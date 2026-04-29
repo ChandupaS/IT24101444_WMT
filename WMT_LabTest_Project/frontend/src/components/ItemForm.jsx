@@ -55,6 +55,10 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
       <label>Image URL</label>
       <input name="imageUrl" value={formData.imageUrl} onChange={handleChange} />
 
+      <label>Model Number</label>
+      <input name="modelNumber" value={formData.modelNumber} onChange={handleChange} required />
+
+
       <button className="btn primary" type="submit">{submitText}</button>
     </form>
   );

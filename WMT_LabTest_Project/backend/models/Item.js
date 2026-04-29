@@ -27,6 +27,11 @@ const itemSchema = new mongoose.Schema(
       default: "",
       trim: true,
     },
+    modelNumber: {
+      type: String,
+      required: [true, "Model number is required"],
+      trim: true,
+    },
   },
   { timestamps: true }
 );
